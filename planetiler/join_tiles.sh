@@ -25,7 +25,7 @@ docker run --rm --name dq_tile_join \
     -v "$SERVER_TILES_PATH":/in:ro \
     -v "$TMP_OUT_FOLDER":/data \
     "$TIPPECANOE_IMAGE" --force --no-tile-size-limit \
-    -n "DeQua" -N "OpenMapTiles + hydrants + rive" \
+    -n "DeQua" -N "OpenMapTiles + idranti + rive + canali" \
     -o /data/dequa_all.mbtiles \
     /in/dequa_tiles.mbtiles /in/dequa_hydrants.mbtiles /in/dequa_rive.mbtiles /in/dequa_canali.mbtiles
 

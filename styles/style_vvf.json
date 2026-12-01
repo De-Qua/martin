@@ -1449,14 +1449,15 @@
         "id": "idranti",
         "type": "symbol",
         "source": "openmaptiles",
-        "source-layer": "hydrants",
+        "source-layer": "idranti",
         "layout": {
           "icon-image": "idrante",
           "icon-allow-overlap": true,
           "icon-ignore-placement": true,
           "icon-size": 0.7
         },
-        "paint": {"icon-opacity": 1}
+        "paint": {"icon-opacity": 1},
+        "minzoom": 14
       },
       {
         "id": "Caserma",
@@ -1468,8 +1469,7 @@
           ["==", "class", "fire_station"]
         ],
         "layout": {
-          "icon-image": "caserma-pompieri",
-          "icon-size": 1.2
+          "icon-image": "caserma-vvf"
         }
       }
     ]
